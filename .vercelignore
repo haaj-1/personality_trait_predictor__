@@ -1,0 +1,9 @@
+# Only the Next.js app is deployed.
+ml/
+SPEC.md
+AGENTS.md
+e2e/
+tests/
+.screens/
+test-results/
+playwright-report/

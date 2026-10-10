@@ -1,22 +1,42 @@
-# Python cache
+# --- Node / Next.js ---
+/node_modules
+/.next/
+/out/
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# --- Env / deploy ---
+.env*
+.vercel
+
+# --- Playwright / screenshots ---
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/.screens/
+
+# --- Python (ml/) ---
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
+*.py[cod]
+.pytest_cache/
 .venv/
-env/
 venv/
-
-# VS Code settings
-.vscode/
-
-# Jupyter Notebook checkpoints
+env/
 .ipynb_checkpoints/
+# Raw dataset and cached downloads (never commit the data)
+ml/data/
+ml/cache/
+ml/legacy_eval/
+*.zip
+*.csv
 
-# OS-specific
+# --- Editors / OS ---
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-
-
+AGENTS.md

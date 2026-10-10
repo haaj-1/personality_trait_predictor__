@@ -1,0 +1,9 @@
+# ML pipeline (ml/pipeline.py). Python 3.9+.
+numpy>=1.23,<2.0
+pandas>=1.5
+scikit-learn>=1.2
+lightgbm>=4.0
+matplotlib>=3.7
+pytest>=7
+# Only needed to reproduce the legacy-model check (the old CatBoost pickles):
+catboost>=1.2

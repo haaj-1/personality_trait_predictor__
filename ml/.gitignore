@@ -1,0 +1,5 @@
+# Raw dataset (downloaded by pipeline.py) and temporary copies of the old pickles
+data/
+legacy_eval/
+__pycache__/
+.pytest_cache/
